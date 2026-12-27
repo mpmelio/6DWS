@@ -1,1 +1,3 @@
-
+Learn React with TypeScript (3.ª edición, 2025) - Carl Rippon
+Aprender TypeScript (2024) - Josh Goldberg
+Aprender SQL (3.ª edición, 2024) - Alan Beaulieu
